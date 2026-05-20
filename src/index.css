@@ -1,0 +1,48 @@
+@import "tailwindcss";
+@plugin "flowbite/plugin";
+@source "../node_modules/flowbite";
+@source "../src";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --hris-primary: #1d4ed8;
+  --hris-primary-hover: #1e40af;
+  --hris-sidebar-bg: #1e293b;
+  --hris-sidebar-text: #94a3b8;
+  --hris-sidebar-active: #3b82f6;
+  --hris-page-bg: #f8fafc;
+  --hris-card-border: #e2e8f0;
+}
+
+html {
+  color-scheme: light;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  background-color: var(--hris-page-bg);
+  color: #111827;
+}
+
+.hris-input input,
+.hris-input select,
+.hris-input textarea {
+  background-color: #fff !important;
+  color: #111827 !important;
+  border-color: #d1d5db !important;
+}
+
+.hris-input input::placeholder,
+.hris-input textarea::placeholder {
+  color: #9ca3af !important;
+}
+
+.hris-input input:disabled,
+.hris-input select:disabled,
+.hris-input textarea:disabled {
+  background-color: #f3f4f6 !important;
+  color: #6b7280 !important;
+}

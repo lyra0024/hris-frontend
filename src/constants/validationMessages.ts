@@ -1,0 +1,27 @@
+export const VALIDATION_MESSAGES = {
+  required: (label: string) => `${label} is required`,
+  minLength: (label: string, min: number) =>
+    `${label} must be at least ${min} characters`,
+  maxLength: (label: string, max: number) =>
+    `${label} must not exceed ${max} characters`,
+  invalidEmail: 'Enter a valid email address',
+  emailTaken: 'This email address is already assigned to another employee',
+  invalidPhone: 'Enter a valid phone number (7–20 digits)',
+  invalidName: 'Use letters only (2–50 characters)',
+  invalidGender: 'Please select a gender',
+  invalidStatus: 'Please select a status',
+  invalidDepartment: 'Please select a department',
+  invalidDesignation: 'Please select a designation',
+  invalidEmploymentType: 'Please select an employment type',
+  dobInvalid: 'Enter a valid date of birth',
+  dobFuture: 'Date of birth cannot be in the future',
+  dobMinAge: 'Employee must be at least 18 years old',
+  dobMaxAge: 'Date of birth cannot be more than 100 years ago',
+  joiningRequired: 'Joining date is required',
+  joiningInvalid: 'Enter a valid joining date',
+  joiningCentury: 'Joining date must be from year 2000 onward',
+  joiningBeforeDob: 'Joining date cannot be before date of birth',
+  joiningFuture: 'Joining date cannot be in the future',
+  designationDepartment: 'Selected designation does not belong to this department',
+  addressMin: 'Address must be at least 5 characters',
+} as const
